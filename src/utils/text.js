@@ -6,7 +6,11 @@ export function sanitizeText(text) {
 }
 
 export function richText(text) {
-  return sanitizeText(text)
+  return text
     .replace(/\*(.*?)\*/g, "<em>$1</em>")
     .replace(/\r\n|\r|\n/g, "<br />");
+}
+
+export function toRichTextHtml(text) {
+  return { __html: richText(sanitizeText(text)) };
 }

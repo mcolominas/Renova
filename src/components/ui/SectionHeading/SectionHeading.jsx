@@ -1,5 +1,5 @@
 import { joinValues } from "../../../utils/joinValues.js";
-import { richText } from "../../../utils/text.js";
+import { toRichTextHtml } from "../../../utils/text.js";
 import styles from "./SectionHeading.module.css";
 
 export default function SectionHeading({
@@ -27,7 +27,7 @@ export default function SectionHeading({
           boxed ? styles.boxed : "",
           className,
         ])}
-        dangerouslySetInnerHTML={{ __html: richText(title) }}
+        dangerouslySetInnerHTML={toRichTextHtml(title)}
       />
     </>
   );
