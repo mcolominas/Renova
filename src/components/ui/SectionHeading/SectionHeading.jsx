@@ -1,5 +1,5 @@
 import { joinValues } from "../../../utils/joinValues.js";
-import { richText } from "../../../utils/richText.js";
+import { richText } from "../../../utils/text.js";
 import styles from "./SectionHeading.module.css";
 
 export default function SectionHeading({

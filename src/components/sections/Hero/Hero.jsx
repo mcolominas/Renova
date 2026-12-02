@@ -1,6 +1,6 @@
 import { home, ids } from "../../../data/lang/es/home.js";
 import { common } from "../../../data/lang/es/common.js";
-import { richText } from "../../../utils/richText.js";
+import { richText } from "../../../utils/text.js";
 import Button from "../../ui/Button/Button.jsx";
 import Icon from "../../ui/Icon/Icon.jsx";
 import Image from "../../ui/Image/Image.jsx";
