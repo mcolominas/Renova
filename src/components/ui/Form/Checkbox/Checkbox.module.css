@@ -1,0 +1,10 @@
+.checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+}
+
+.checkbox input {
+  margin-top: var(--space-2xs);
+  accent-color: var(--color-brand);
+}

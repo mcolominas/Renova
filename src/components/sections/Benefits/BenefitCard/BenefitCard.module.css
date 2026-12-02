@@ -1,0 +1,66 @@
+.card {
+  position: relative;
+  overflow: hidden;
+  padding: var(--space-3xl) var(--space-xl) var(--space-xl);
+  border-bottom: 4px solid transparent;
+  background: var(--color-white);
+  counter-increment: benefit;
+  transition: 0.3s;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 56px;
+  height: 4px;
+  background: var(--color-brand);
+}
+
+.card::after {
+  content: "0" counter(benefit);
+  position: absolute;
+  top: 12px;
+  right: 24px;
+  color: rgba(151, 7, 24, 0.09);
+  font: var(--heading-4xl) / 1 var(--font-display);
+}
+
+.card:hover {
+  border-color: #970718;
+  box-shadow: 0 25px 50px -12px rgba(27, 21, 20, 0.1);
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  margin-bottom: var(--space-lg);
+  background: var(--color-background);
+  color: var(--color-brand);
+  font-size: var(--text-xl);
+  transition: 0.15s;
+}
+
+.card:hover .icon {
+  background: var(--color-brand);
+  color: var(--color-white);
+}
+
+.title {
+  margin-bottom: var(--space-sm);
+  font: var(--heading-sm) / 1.33 var(--font-display);
+}
+
+.description {
+  color: var(--color-text-muted);
+  line-height: 1.625;
+}
+
+@media (min-width: 1024px) {
+  .card:nth-child(3n + 2) {
+    transform: translateY(32px);
+  }
+}

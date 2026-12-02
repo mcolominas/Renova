@@ -1,0 +1,19 @@
+.trust {
+  position: relative;
+  z-index: 1;
+  margin-top: calc(var(--space-3xl) * -1);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 4px solid #970718;
+  background: var(--color-white);
+  box-shadow: 0 25px 50px -12px rgba(27, 21, 20, 0.1);
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

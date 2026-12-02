@@ -1,0 +1,22 @@
+.control {
+  display: block;
+  width: 100%;
+  margin-top: var(--space-xs);
+  padding: var(--space-md);
+  border: 0;
+  border-radius: 4px;
+  background: var(--color-background);
+  color: var(--color-ink);
+  font-size: var(--text-base);
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.control:focus {
+  outline: 2px solid var(--color-brand);
+}
+
+.control[aria-invalid="true"] {
+  outline: 2px solid #b3261e;
+}

@@ -1,0 +1,15 @@
+.place {
+  padding: var(--space-xs) var(--space-md);
+  background: var(--color-background);
+}
+
+.primary {
+  background: var(--color-brand);
+  color: var(--color-white);
+}
+
+.place:last-child {
+  border: 1px dashed rgba(27, 21, 20, 0.3);
+  background: transparent;
+  color: var(--color-text-muted);
+}

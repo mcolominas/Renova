@@ -1,0 +1,11 @@
+.stars {
+  display: inline-flex;
+}
+
+.default {
+  color: #e8a317;
+}
+
+.light {
+  color: #ffd27a;
+}

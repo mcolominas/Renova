@@ -1,0 +1,40 @@
+.projects {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-ink);
+  color: var(--color-white);
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+}
+
+.viewAllLink {
+  display: flex;
+  width: fit-content;
+  margin-left: 0;
+  border-color: #ff9aa4;
+}
+
+.viewAllLink:hover {
+  color: var(--color-brand-light);
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-4xl) var(--space-xl);
+  padding-top: var(--space-6xl);
+}
+
+@media (min-width: 640px) {
+  .viewAllLink {
+    margin-left: auto;
+  }
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

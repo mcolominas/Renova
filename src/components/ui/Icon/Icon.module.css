@@ -1,0 +1,13 @@
+.icon {
+  display: inline-block;
+  flex-shrink: 0;
+  width: auto;
+  max-width: 1.3em;
+  height: 1em;
+  fill: currentColor;
+  vertical-align: -0.125em;
+}
+
+.spaced {
+  margin-inline-end: var(--space-xs);
+}
